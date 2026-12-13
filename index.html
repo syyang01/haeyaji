@@ -22,6 +22,17 @@
     @media(max-width:1050px){.shell{padding:0 22px 42px}.column{padding:19px 16px}.board{gap:13px}.toolbar{align-items:flex-start;flex-direction:column}.tools{width:100%;justify-content:flex-end}.intro h1{font-size:31px}.brand .brand-sub{display:none}}
     @media(max-width:710px){.shell{padding:0 15px 35px}.topbar{height:77px}.brand-mark{width:36px;height:36px}.brand strong{font-size:22px}.top-actions{gap:5px}.top-actions .ghost-btn .button-label{display:none}.ghost-btn{padding:10px}.top-actions .primary-btn{font-size:12px;padding:11px 12px}.intro{margin:27px 0 23px;display:block}.intro h1{font-size:27px;letter-spacing:-1.3px}.intro p{font-size:12px}.intro-date{display:none}.stats{gap:6px}.stat{padding:9px 11px;font-size:11px;gap:6px}.stat b{font-size:13px}.tools{justify-content:stretch;gap:7px}.search{min-width:0;max-width:none;flex:1}.sort-control{flex:0 0 auto}.sort-control select{max-width:110px}.board{grid-template-columns:1fr;gap:15px}.column{min-height:unset;padding:18px 17px 17px;border-radius:19px}.task-list{min-height:145px}.task-card{min-height:86px}.col-heading h2{font-size:17px}.empty{min-height:150px}.bottom{margin-top:15px}.completed{padding:0 16px}.dialog-head{padding:20px 20px 12px}.editor-form{padding:0 20px 22px}.field-pair{grid-template-columns:1fr;gap:0}.field{margin-top:13px}.editor{width:min(96vw,540px)}}
     @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
+    /* 완료 캘린더: 날짜별 기록은 남기되 오늘 목록만 자동으로 갱신 */
+    .history{margin-top:22px;background:#fff;border:1px solid var(--line);border-radius:24px;box-shadow:var(--shadow);padding:26px 27px 25px}
+    .history-head{display:flex;justify-content:space-between;align-items:flex-end;gap:22px;margin-bottom:23px}
+    .history-head .eyebrow{margin-bottom:7px;font-size:10px}.history-head h2{font-size:21px;letter-spacing:-.8px;margin:0;font-weight:850}.history-head p{color:#989f93;font-size:12px;line-height:1.65;margin:8px 0 0}
+    .month-switch{display:flex;align-items:center;gap:8px;flex-shrink:0}.month-switch strong{min-width:112px;text-align:center;font-size:14px;color:#485b49}.month-switch button{width:33px;height:33px;display:grid;place-items:center;border-radius:10px;background:#f4f6f1;color:#6f876f}.month-switch button:hover{background:#e5ede3}.month-switch button svg{width:17px;height:17px}.month-switch button.back-today{width:auto;padding:0 11px;font-weight:800;font-size:11px;background:#e9f0e7}
+    .history-body{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:22px;align-items:stretch}.calendar-pane{min-width:0}.weekdays,.calendar-days{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px}.weekdays{margin-bottom:8px}.weekdays span{text-align:center;color:#9ba69c;font-size:11px;font-weight:750;padding:4px 0}.weekdays span:nth-child(7){color:#ca9b99}
+    .cal-day,.cal-placeholder{min-width:0;aspect-ratio:1.15;min-height:43px;border-radius:11px}.cal-day{background:#f8faf7;display:flex;align-items:center;flex-direction:column;justify-content:center;gap:4px;border:1px solid transparent;color:#637365;transition:background .14s,border .14s}.cal-day:hover{background:#e8f0e5}.cal-day .day-number{font-size:12px;font-weight:750;line-height:1}.cal-day.is-today .day-number{text-decoration:underline;text-underline-offset:3px}.cal-day.is-selected{background:#e2eee1;border-color:#7da887;color:#365e46}.cal-day .day-bubble{display:grid;place-items:center;min-width:17px;height:17px;padding:0 4px;border-radius:8px;background:#7eab87;color:#fff;font-size:10px;font-weight:850;line-height:1}.cal-day.is-selected .day-bubble{background:#4e815c}.cal-day .day-blank{height:17px}.cal-placeholder{background:transparent}
+    .cal-help{margin:16px 0 0;color:#a4aca1;font-size:10.5px;display:flex;align-items:center;gap:7px;line-height:1.6}.cal-help-dot{display:inline-block;background:#7eab87;width:8px;height:8px;border-radius:50%;flex-shrink:0}
+    .day-pane{min-width:0;background:#f9fbf8;border:1px solid #edf0e9;border-radius:17px;padding:20px 20px 15px;display:flex;flex-direction:column;min-height:280px}.day-head{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:18px}.day-eyebrow{font-size:9px;letter-spacing:.11em;font-weight:850;color:#86a18a}.day-head h3{font-size:17px;letter-spacing:-.5px;margin:5px 0 0}.day-count{background:#e6efe3;padding:5px 10px;border-radius:999px;font-size:11px;font-weight:800;color:#567761;white-space:nowrap}.day-pane .completed-items{display:flex;flex-direction:column;gap:8px;min-height:95px}.day-pane .completed-row{padding:11px 12px;background:#fff;border:1px solid #ebeee8;border-radius:11px;display:flex;justify-content:space-between;align-items:center;gap:10px}.day-pane .done-name{text-decoration:none;color:#556759;font-size:12px;font-weight:750;word-break:break-word}.day-pane .done-date{font-size:10px;color:#adb6aa;margin-top:5px}.day-pane .completed-row button{background:#f3f7f1;border:1px solid #e2e9df;border-radius:9px;padding:7px 9px;font-size:11px;font-weight:750;color:#66826a;flex-shrink:0}.day-pane .completed-empty{font-size:12px;color:#abb4a9;line-height:1.7;margin:9px 0}.day-note{font-size:10.5px;color:#a2aaa0;line-height:1.6;margin:auto 0 0;padding-top:14px}
+    @media(max-width:950px){.history-body{grid-template-columns:1fr}.day-pane{min-height:165px}.history-head{align-items:flex-start;flex-wrap:wrap}.history{padding:22px 20px}.cal-day,.cal-placeholder{aspect-ratio:1.4}}
+    @media(max-width:710px){.history{padding:20px 15px;border-radius:19px;margin-top:15px}.history-head{gap:14px}.history-head h2{font-size:19px}.month-switch{width:100%;justify-content:flex-end}.month-switch strong{min-width:105px}.weekdays,.calendar-days{gap:3px}.cal-day,.cal-placeholder{aspect-ratio:1;min-height:38px;border-radius:9px}.cal-day .day-number{font-size:11px}.history-body{gap:14px}.day-pane{padding:17px 14px 13px}}
   </style>
 </head>
 <body>
@@ -58,8 +69,28 @@
         <div class="end-hint"><span data-icon="move"></span>양쪽 영역 사이에서 자유롭게 이동</div>
       </div>
     </section>
-    <section class="bottom">
-      <details class="completed" id="completedDetails"><summary><span class="completed-title"><span data-icon="archive"></span>완료한 일 <span class="completed-count" id="completedCount">0</span></span><span class="summary-right">펼쳐보기 <span data-icon="chevron-down"></span></span></summary><div class="completed-items" id="completedList"></div></details>
+    <section class="history" aria-label="완료 기록 캘린더">
+      <div class="history-head">
+        <div><div class="eyebrow">DONE LOG</div><h2>해낸 일 달력</h2><p>오늘 끝낸 일은 이곳에 모여요. 날짜가 바뀌면 오늘 목록에서는 사라지고, 달력에 기록으로 남아요.</p></div>
+        <div class="month-switch" aria-label="달력 월 이동">
+          <button type="button" id="prevMonth" aria-label="이전 달"><span data-icon="left"></span></button>
+          <strong id="monthLabel" aria-live="polite"></strong>
+          <button type="button" id="nextMonth" aria-label="다음 달"><span data-icon="right"></span></button>
+          <button type="button" class="back-today" id="todayMonth">오늘</button>
+        </div>
+      </div>
+      <div class="history-body">
+        <div class="calendar-pane">
+          <div class="weekdays"><span>월</span><span>화</span><span>수</span><span>목</span><span>금</span><span>토</span><span>일</span></div>
+          <div class="calendar-days" id="calendarGrid" aria-label="날짜별 완료 기록"></div>
+          <p class="cal-help"><span class="cal-help-dot"></span>숫자가 표시된 날에는 완료 기록이 있어요. 날짜를 눌러 확인해 보세요.</p>
+        </div>
+        <aside class="day-pane" aria-label="선택한 날짜의 완료 목록">
+          <div class="day-head"><div><span class="day-eyebrow" id="daySubtitle">TODAY'S DONE</span><h3 id="selectedDateLabel">오늘 완료한 일</h3></div><span class="day-count" id="dayCount">0개</span></div>
+          <div class="completed-items" id="completedList"></div>
+          <p class="day-note" id="dayNote"></p>
+        </aside>
+      </div>
     </section>
     <footer class="footnote">이 보드의 내용은 현재 브라우저에 자동 저장됩니다. 다른 기기와 자동 동기화되지는 않아요.<br><button id="clearDemo" hidden>예시 블록만 지우기</button><span id="demoDivider" hidden> · </span><button id="resetBoard">모든 데이터 초기화</button></footer>
   </main>
@@ -119,6 +150,7 @@
   const lists={now:$('#listNow'),later:$('#listLater')};
   let tasks=[];
   let sort='manual';let query='';let editingId=null;let editorChecks=[];let selectedColor=palette[0];let menuTaskId=null;let drag=null;let toastTimer;
+  let selectedHistoryDate=localDateParts(new Date());let historyMonth=selectedHistoryDate.slice(0,7);let lastLiveDate=selectedHistoryDate;
   const nowTime=()=>Date.now();
   const genId=()=>typeof crypto!=='undefined'&&crypto.randomUUID?crypto.randomUUID():`${Date.now()}-${Math.random().toString(36).slice(2)}`;
   const esc=(s)=>String(s??'').replace(/[&<>"']/g,ch=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
@@ -148,11 +180,44 @@
     <button class="task-main" data-edit="${esc(t.id)}" type="button"><div class="task-title">${esc(t.title)}</div>${t.notes?`<div class="task-summary">${esc(t.notes)}</div>`:''}<div class="task-meta">${pill(t)}${n?`<span class="meta-tag">${ic('check-circle')}${done}/${n} 완료</span>`:''}</div></button>
     <button class="more-btn" data-menu="${esc(t.id)}" type="button" title="블록 관리" aria-label="${esc(t.title)} 관리 메뉴">${ic('dots')}</button>
   </article>`}
+  function completedDate(t){return localDateParts(new Date(t.completedAt))}
+  function renderHistory(completed){
+    const today=localDateParts(new Date());
+    if(today!==lastLiveDate){
+      if(selectedHistoryDate===lastLiveDate){selectedHistoryDate=today;historyMonth=today.slice(0,7)}
+      lastLiveDate=today;
+      $('#todayLabel').textContent=new Intl.DateTimeFormat('ko-KR',{year:'numeric',month:'long',day:'numeric',weekday:'long'}).format(new Date());
+    }
+    const [year,month]=historyMonth.split('-').map(Number);
+    $('#monthLabel').textContent=`${year}년 ${month}월`;
+    const first=new Date(year,month-1,1);
+    const lead=(first.getDay()+6)%7;
+    const length=new Date(year,month,0).getDate();
+    const counts=new Map();
+    for(const t of completed){const d=completedDate(t);counts.set(d,(counts.get(d)||0)+1)}
+    const cells=[];
+    for(let i=0;i<lead;i++)cells.push('<span class="cal-placeholder" aria-hidden="true"></span>');
+    for(let day=1;day<=length;day++){
+      const date=`${year}-${String(month).padStart(2,'0')}-${String(day).padStart(2,'0')}`;
+      const count=counts.get(date)||0;
+      cells.push(`<button type="button" class="cal-day${date===today?' is-today':''}${date===selectedHistoryDate?' is-selected':''}" data-cal-date="${date}" aria-label="${date}, 완료 ${count}개" aria-pressed="${date===selectedHistoryDate}"><span class="day-number">${day}</span>${count?`<span class="day-bubble">${count}</span>`:'<span class="day-blank" aria-hidden="true"></span>'}</button>`);
+    }
+    while(cells.length%7)cells.push('<span class="cal-placeholder" aria-hidden="true"></span>');
+    $('#calendarGrid').innerHTML=cells.join('');
+    const selected=completed.filter(t=>completedDate(t)===selectedHistoryDate).sort((a,b)=>b.completedAt-a.completedAt);
+    const todays=completed.filter(t=>completedDate(t)===today).length;
+    $('#stats').innerHTML=`<span class="stat"><i class="statdot"></i>해야 할 일 <b>${tasks.filter(t=>!t.completedAt&&t.area==='now').length}</b></span><span class="stat"><i class="statdot"></i>앞으로 할 일 <b>${tasks.filter(t=>!t.completedAt&&t.area==='later').length}</b></span><span class="stat"><i class="statdot"></i>오늘 완료 <b>${todays}</b></span>`;
+    $('#selectedDateLabel').textContent=selectedHistoryDate===today?'오늘 완료한 일':`${dateLabel(selectedHistoryDate)} 완료한 일`;
+    $('#daySubtitle').textContent=selectedHistoryDate===today?"TODAY'S DONE":'DONE HISTORY';
+    $('#dayCount').textContent=`${selected.length}개`;
+    const visible=selected.filter(searched);
+    $('#completedList').innerHTML=visible.length?visible.map(t=>`<div class="completed-row"><div><div class="done-name">${esc(t.title)}</div><div class="done-date">${new Intl.DateTimeFormat('ko-KR',{hour:'numeric',minute:'2-digit'}).format(new Date(t.completedAt))} 완료</div></div><button type="button" data-restore="${esc(t.id)}">되돌리기</button></div>`).join(''):`<p class="completed-empty">${selected.length&&query?'검색 결과가 없어요.':selectedHistoryDate===today?'오늘 완료한 일은 아직 없어요.':'이날 완료한 일은 없어요.'}</p>`;
+    $('#dayNote').textContent=selectedHistoryDate===today?'날짜가 바뀌면 오늘 목록은 비워지고, 완료 기록은 달력에 그대로 남아요.':'이날의 완료 기록이에요. 필요하면 되돌리기로 다시 할 일에 넣을 수 있어요.';
+  }
   function render(){const now=tasks.filter(t=>!t.completedAt&&t.area==='now');const later=tasks.filter(t=>!t.completedAt&&t.area==='later');const completed=tasks.filter(t=>!!t.completedAt);
-    $('#stats').innerHTML=`<span class="stat"><i class="statdot"></i>해야 할 일 <b>${now.length}</b></span><span class="stat"><i class="statdot"></i>앞으로 할 일 <b>${later.length}</b></span><span class="stat"><i class="statdot"></i>완료 <b>${completed.length}</b></span>`;
-    $('#countNow').textContent=now.length;$('#countLater').textContent=later.length;$('#completedCount').textContent=completed.length;
+    $('#countNow').textContent=now.length;$('#countLater').textContent=later.length;
     for(const area of ['now','later']){const visible=ordered(area).filter(searched);lists[area].innerHTML=visible.length?visible.map(card).join(''):`<div class="empty">${ic(area==='now'?'list':'bookmark')}<strong>${query?'검색 결과가 없어요':area==='now'?'아직 해야 할 일이 없어요':'언젠가 하고 싶은 일을 모아보세요'}</strong><span>${query?'검색어를 바꾸거나 지워보세요.':area==='now'?'오늘 해야 할 일을 하나씩 쌓아보세요.':'기억해 두고 싶은 계획도 적어두면 좋아요.'}</span>${query?'':`<button type="button" data-add="${area}">+ 첫 블록 만들기</button>`}</div>`}
-    $('#completedList').innerHTML=completed.length?completed.sort((a,b)=>b.completedAt-a.completedAt).filter(searched).map(t=>`<div class="completed-row"><div><div class="done-name">${esc(t.title)}</div><div class="done-date">${new Intl.DateTimeFormat('ko-KR',{year:'numeric',month:'long',day:'numeric'}).format(new Date(t.completedAt))} 완료</div></div><button type="button" data-restore="${esc(t.id)}">되돌리기</button></div>`).join('')||'<p class="completed-empty">검색 결과가 없어요.</p>':'<p class="completed-empty">완료한 일이 아직 없어요. 완료 버튼을 누르면 여기에 모아둘게요.</p>';
+    renderHistory(completed);
     const demoExists=tasks.some(t=>t.demo);$('#clearDemo').hidden=!demoExists;$('#demoDivider').hidden=!demoExists;
   }
   function find(id){return tasks.find(t=>t.id===id)}
@@ -160,7 +225,7 @@
   function updateOrder(area,ids){ids.forEach((id,i)=>{const t=find(id);if(t){t.area=area;t.position=i}})}
   function move(id,dest){const t=find(id);if(!t||t.completedAt)return;t.area=dest;t.position=nextPos(dest);t.demo=false;save();render();toast(dest==='now'?'해야 할 일로 옮겼어요.':'앞으로 할 일로 옮겼어요.')}
   function shift(id,direction){const t=find(id);if(!t||t.completedAt)return;const peers=tasks.filter(x=>x.area===t.area&&!x.completedAt).sort((a,b)=>a.position-b.position);const idx=peers.findIndex(x=>x.id===id);const target=peers[idx+direction];if(!target){toast(direction<0?'이미 맨 위에 있어요.':'이미 맨 아래에 있어요.');return}const original=t.position;t.position=target.position;target.position=original;t.demo=false;save();render()}
-  function complete(id){const t=find(id);if(!t)return;t.completedAt=nowTime();t.demo=false;save();render();toast('완료한 일에 보관했어요. 수고했어요!')}
+  function complete(id){const t=find(id);if(!t)return;t.completedAt=nowTime();t.demo=false;save();render();toast('오늘 완료한 일에 기록했어요!')}
   function restore(id){const t=find(id);if(!t)return;t.completedAt=null;t.position=nextPos(t.area);t.demo=false;save();render();toast('블록을 다시 보드로 옮겼어요.')}
   function removeTask(id){const t=find(id);if(!t)return;if(!confirm(`'${t.title}' 블록을 삭제할까요?\n삭제한 블록은 되돌릴 수 없어요.`))return;tasks=tasks.filter(x=>x.id!==id);save();render();if($('#editor').open)$('#editor').close();toast('블록을 삭제했어요.')}
   function duplicate(id){const t=find(id);if(!t)return;const copy={...t,id:genId(),title:t.title+' (복사)',createdAt:nowTime(),position:nextPos(t.area),completedAt:null,demo:false,checks:t.checks.map(x=>({...x,id:genId()}))};tasks.push(copy);save();render();toast('블록을 복제했어요.')}
@@ -181,6 +246,13 @@
   function dragCancel(){finishDrag();render()}
   function finishDrag(){window.removeEventListener('pointermove',dragMove);window.removeEventListener('pointerup',dragEnd);window.removeEventListener('pointercancel',dragCancel);if(drag?.ghost)drag.ghost.remove();if(drag?.placeholder)drag.placeholder.remove();document.body.style.userSelect='';document.querySelectorAll('.column').forEach(el=>el.classList.remove('is-over'));$('.board').classList.remove('dragging');drag=null}
   document.addEventListener('click',e=>{const add=e.target.closest('[data-add]');if(add){openEditor(null,add.dataset.add);return}const edit=e.target.closest('[data-edit]');if(edit){openEditor(edit.dataset.edit);return}const completeBtn=e.target.closest('[data-complete]');if(completeBtn){complete(completeBtn.dataset.complete);return}const restoreBtn=e.target.closest('[data-restore]');if(restoreBtn){restore(restoreBtn.dataset.restore);return}const menuBtn=e.target.closest('[data-menu]');if(menuBtn){openMenu(menuBtn.dataset.menu,menuBtn);return}const action=e.target.closest('[data-action]');if(action&&menuTaskId){handleAction(action.dataset.action,menuTaskId);return}if(!e.target.closest('#taskMenu'))hideMenu()});
+  $('#calendarGrid').addEventListener('click',e=>{const day=e.target.closest('[data-cal-date]');if(!day)return;selectedHistoryDate=day.dataset.calDate;render()});
+  function shiftHistoryMonth(direction){const [year,month]=historyMonth.split('-').map(Number);const dt=new Date(year,month-1+direction,1);historyMonth=localDateParts(dt).slice(0,7);selectedHistoryDate=localDateParts(dt);render()}
+  $('#prevMonth').addEventListener('click',()=>shiftHistoryMonth(-1));
+  $('#nextMonth').addEventListener('click',()=>shiftHistoryMonth(1));
+  $('#todayMonth').addEventListener('click',()=>{selectedHistoryDate=localDateParts(new Date());historyMonth=selectedHistoryDate.slice(0,7);render()});
+  setInterval(()=>{if(localDateParts(new Date())!==lastLiveDate)render()},60000);
+  window.addEventListener('focus',()=>{if(localDateParts(new Date())!==lastLiveDate)render()});
   $('#board').addEventListener('pointerdown',e=>{const h=e.target.closest('[data-handle]');if(h)dragStart(e,h)});
   $('#globalAdd').addEventListener('click',()=>openEditor(null,'now'));
   $('#dialogClose').addEventListener('click',closeEditor);$('#cancelBtn').addEventListener('click',closeEditor);
